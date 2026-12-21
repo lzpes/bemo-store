@@ -28,7 +28,7 @@ npm test
 
 `npm run preview -- --port 5180` serve o build local. Os testes iniciam a prévia na porta 5180 se estiver livre. Capturas em `docs/screenshots`; relatório em `playwright-report`.
 
-O workflow `.github/workflows/quality.yml` está preparado para lint, build e testes. Executado com sucesso no GitHub: https://github.com/lzpes/bemo-store/actions/runs/50700820897. Render publica commits na `main`; aguarde a CI passar antes de integrar alterações.
+O workflow `.github/workflows/quality.yml` está preparado para lint, build e testes. Executado com sucesso no GitHub: https://github.com/lzpes/bemo-store/actions/runs/50700820897. O serviço Render está configurado para a `main`, mas novos commits ainda não dispararam deploy: falta concluir o vínculo com o GitHub no Dashboard do Render, que exige login. Até essa validação, o Codex pode publicar novas versões pela integração Render. Aguarde a CI passar antes de integrar alterações.
 
 ## Onde alterar
 
