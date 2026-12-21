@@ -11,7 +11,7 @@ Protótipo demonstrativo de e-commerce brasileiro multimarcas de autocuidado imp
 - [Revisão visual crítica](docs/revisao-design.md)
 - [Inicial desktop](docs/screenshots/desktop-inicio.png), [mobile](docs/screenshots/mobile-inicio.png), [catálogo](docs/screenshots/desktop-catalogo.png), [produto](docs/screenshots/mobile-produto-nivelazione-pes.png) e [sacola](docs/screenshots/mobile-sacola-preenchida.png).
 
-Repositório independente criado: https://github.com/lzpes/bemo-store. O Git local usa a branch `main`. Nenhum repositório de outro projeto foi utilizado. O `render.yaml` está preparado para Static Site com rotas SPA. A hospedagem está sendo conectada; consulte `docs/publicacao.md` para o estado verificado.
+Repositório independente criado: https://github.com/lzpes/bemo-store. O Git local usa a branch `main`. Nenhum repositório de outro projeto foi utilizado. O `render.yaml` está preparado para Static Site com rotas SPA. Site publicado: https://bemo-store-9xbh.onrender.com. Consulte `docs/publicacao.md` para os detalhes da publicação.
 
 ## Executar e verificar
 
@@ -28,7 +28,7 @@ npm test
 
 `npm run preview -- --port 5180` serve o build local. Os testes iniciam a prévia na porta 5180 se estiver livre. Capturas em `docs/screenshots`; relatório em `playwright-report`.
 
-O workflow `.github/workflows/quality.yml` está preparado para lint, build e testes. Ainda não foi executado no GitHub. Render publica commits na `main`; aguarde a CI passar antes de integrar alterações.
+O workflow `.github/workflows/quality.yml` está preparado para lint, build e testes. Executado com sucesso no GitHub: https://github.com/lzpes/bemo-store/actions/runs/50700820897. Render publica commits na `main`; aguarde a CI passar antes de integrar alterações.
 
 ## Onde alterar
 
