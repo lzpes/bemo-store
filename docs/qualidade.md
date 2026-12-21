@@ -21,7 +21,7 @@ Medição exploratória em Chrome headless, localhost, 390×844, CPU 4× e sem l
 
 ## Limites reais
 
-- Site publicado por HTTPS; acesso direto a /catalogo e headers SPA verificados. O deploy automático está configurado; prova por novo commit em andamento.
+- Site publicado por HTTPS; acesso direto a /catalogo e headers SPA verificados. O deploy automático está configurado, mas dois commits posteriores não dispararam publicação; o vínculo Git precisa de conclusão no Dashboard autenticado do Render.
 - Nenhuma fotografia incluída sem autorização confirmada. Espaços reservados intencionais; não houve imagem real a validar nem galeria multifoto a exercitar. Código pronto para `images`.
 - Sem testes em Safari/iOS real, Firefox, leitor de tela ou aparelhos físicos.
 - Falha de quota de armazenamento tratada no código, mas não simulada na suíte.
