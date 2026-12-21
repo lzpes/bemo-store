@@ -1,0 +1,56 @@
+# bemo.
+
+Protótipo demonstrativo de e-commerce brasileiro multimarcas de autocuidado importado. React + TypeScript + Vite, React Router, Tailwind CSS, Lucide e Manrope hospedada localmente. Sem backend, cadastro, pagamento, analytics ou pedidos reais.
+
+## Entrega
+
+- [Identidade e referências](docs/design.md)
+- [Catálogo oficial e pendências de fotos](docs/catalogo.md)
+- [Publicação no GitHub e Render](docs/publicacao.md)
+- [Resultados dos testes](docs/qualidade.md)
+- [Revisão visual crítica](docs/revisao-design.md)
+- [Inicial desktop](docs/screenshots/desktop-inicio.png), [mobile](docs/screenshots/mobile-inicio.png), [catálogo](docs/screenshots/desktop-catalogo.png), [produto](docs/screenshots/mobile-produto-nivelazione-pes.png) e [sacola](docs/screenshots/mobile-sacola-preenchida.png).
+
+Repositório independente criado: https://github.com/lzpes/bemo-store. O Git local usa a branch `main`. Nenhum repositório de outro projeto foi utilizado. O `render.yaml` está preparado para Static Site com rotas SPA. A hospedagem está sendo conectada; consulte `docs/publicacao.md` para o estado verificado.
+
+## Executar e verificar
+
+Requer Node.js 22.12+ (validado com Node 24) e npm.
+
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run build
+npx playwright install chromium
+npm test
+```
+
+`npm run preview -- --port 5180` serve o build local. Os testes iniciam a prévia na porta 5180 se estiver livre. Capturas em `docs/screenshots`; relatório em `playwright-report`.
+
+O workflow `.github/workflows/quality.yml` está preparado para lint, build e testes. Ainda não foi executado no GitHub. Render publica commits na `main`; aguarde a CI passar antes de integrar alterações.
+
+## Onde alterar
+
+| Alteração | Arquivo |
+|---|---|
+| Produtos, marcas, preços e fontes | `src/data/catalog.ts` |
+| Inicial e campanhas | `src/pages/Home.tsx` |
+| Identidade e responsividade | `src/styles.css` |
+| Cabeçalho, menu e rodapé | `src/components/Layout.tsx` |
+| Filtros e pesquisa | `src/pages/Catalog.tsx` |
+| Produto e galeria | `src/pages/Product.tsx` |
+| Sacola persistente | `src/features/cart.tsx` |
+| Atendimento, conta, políticas e checkout | `src/pages/Utility.tsx` |
+| Rotas | `src/App.tsx` |
+| Hospedagem e SPA | `render.yaml` |
+
+Para fotos autorizadas, salve WebP/AVIF em `public/images/` e preencha `image` e `images` no catálogo com `/images/arquivo.webp`. A galeria gera miniaturas quando há fotos. Preserve produto, embalagem, proporção e direitos de uso. Atualmente não há fotografias: os espaços reservados são explícitos, e esta é uma pendência de acabamento.
+
+Preços estimados; não criar avaliações, vendas, estoque ou descontos fictícios. `Novidades` apresenta candidatos à estreia; `Ofertas` informa ausência de promoções. Necessidades sem produtos têm estado vazio. Não classificar limpadores faciais para acne corporal.
+
+## Abrir a operação
+
+Manter a demonstração até validar fornecedores, importação, regularização, rotulagem, disponibilidade da marca, direitos de imagens, políticas finais e atendimento. Não ativar vendas ou coleta de dados sem desenvolver e revisar os serviços adequados.
+
+Nenhum serviço pago foi contratado. Franquias da hospedagem precisam ser conferidas na publicação; excedentes não foram autorizados.
