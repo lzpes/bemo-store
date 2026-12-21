@@ -21,15 +21,19 @@ Medição exploratória em Chrome headless, localhost, 390×844, CPU 4× e sem l
 
 ## Limites reais
 
-- Publicação, HTTPS público, SPA no CDN e deploy automático não verificados: falta acesso para criar o repositório independente.
+- Site publicado por HTTPS; acesso direto a /catalogo e headers SPA verificados. O deploy automático está configurado; prova por novo commit em andamento.
 - Nenhuma fotografia incluída sem autorização confirmada. Espaços reservados intencionais; não houve imagem real a validar nem galeria multifoto a exercitar. Código pronto para `images`.
 - Sem testes em Safari/iOS real, Firefox, leitor de tela ou aparelhos físicos.
 - Falha de quota de armazenamento tratada no código, mas não simulada na suíte.
 - Fórmulas, rótulos e modo de uso ainda exigem validação operacional antes da venda.
 - Sem frete, estoque, cadastro, envio de mensagens, pedido ou pagamento ativo.
-- CI escrita, ainda não executada no GitHub.
+- CI executada no GitHub com sucesso: https://github.com/lzpes/bemo-store/actions/runs/50700820897.
 
 ## Reproduzir
 
 `npm ci`, `npm run lint`, `npm run build`, `npx playwright install chromium`, `npm test`. Playwright inicia ou reutiliza a prévia na porta 5180 com contextos isolados.
 A configuração portátil foi verificada também no Chromium padrão: 18 testes aprovados (24,6 segundos), com screenshots regenerados.
+
+## Verificação pública no Render
+
+Site: https://bemo-store-9xbh.onrender.com. A mesma suíte passou no endereço publicado: 18 testes em 39,5 segundos, incluindo três resoluções, links/rotas, console e assets, menu, pesquisa/filtros, sacola/checkout e auditoria Axe. As capturas foram regeneradas a partir da hospedagem. Não foram encontrados erros HTTP nas páginas verificadas. A CI GitHub do primeiro commit completo também terminou com sucesso.
