@@ -1,0 +1,39 @@
+{
+  "environment": "Chrome headless, localhost, 390x844, CPU 4x, sem limitação de rede; não representa desempenho público",
+  "lcp": 840,
+  "cls": 0,
+  "fcp": 840,
+  "resources": [
+    {
+      "name": "index-DphXSmmI.js",
+      "bytes": 95986,
+      "duration": 18.5
+    },
+    {
+      "name": "index-DTAP3JWn.css",
+      "bytes": 11921,
+      "duration": 10.400000000372529
+    },
+    {
+      "name": "manrope-latin-wght-normal-B6Sd7_ZV.woff2",
+      "bytes": 24832,
+      "duration": 410.3999999994412
+    },
+    {
+      "name": "manrope-latin-ext-wght-normal-C-cYlMBm.woff2",
+      "bytes": 15460,
+      "duration": 100.80000000074506
+    },
+    {
+      "name": "favicon.svg",
+      "bytes": 527,
+      "duration": 2.7999999998137355
+    }
+  ],
+  "navigation": [
+    {
+      "domContentLoaded": 146.29999999981374,
+      "load": 151.69999999925494
+    }
+  ]
+}
