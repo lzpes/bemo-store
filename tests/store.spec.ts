@@ -126,6 +126,14 @@ test("pesquisa, filtros, ordenação e estado vazio", async ({ page }, info) => 
   await expect(page.locator(".product-card").first()).toContainText("R$ 69,90");
   await page.goto("/catalogo?necessidade=Ronco");
   await expect(page.getByText("Nenhum produto por aqui, ainda.")).toBeVisible();
+  for (const [country, count] of [
+    ["Espanha", 2],
+    ["Itália", 1],
+    ["Polônia", 3],
+  ] as const) {
+    await page.goto(`/catalogo?q=${encodeURIComponent(country)}`);
+    await expect(page.locator(".product-card")).toHaveCount(count);
+  }
 });
 test("sacola persistente, quantidades, subtotal e checkout", async ({
   page,
