@@ -1,10 +1,10 @@
 # bemo.
 
-Protótipo demonstrativo de e-commerce brasileiro multimarcas de autocuidado importado. React + TypeScript + Vite, React Router, Tailwind CSS, Lucide e Manrope hospedada localmente. Sem backend, cadastro, pagamento, analytics ou pedidos reais.
+Protótipo demonstrativo de e-commerce brasileiro multimarcas de autocuidado importado. React + TypeScript + Vite, React Router, Tailwind CSS, Lucide e Familjen Grotesk e Archivo hospedadas localmente. Sem backend, cadastro, pagamento, analytics ou pedidos reais.
 
 ## Entrega
 
-- [Identidade e referências](docs/design.md)
+- [Identidade e referências](docs/identidade-v2.md)
 - [Catálogo oficial e pendências de fotos](docs/catalogo.md)
 - [Publicação no GitHub e Render](docs/publicacao.md)
 - [Resultados dos testes](docs/qualidade.md)
@@ -28,7 +28,7 @@ npm test
 
 `npm run preview -- --port 5180` serve o build local. Os testes iniciam a prévia na porta 5180 se estiver livre. Capturas em `docs/screenshots`; relatório em `playwright-report`.
 
-O workflow `.github/workflows/quality.yml` está preparado para lint, build e testes. Executado com sucesso no GitHub: https://github.com/lzpes/bemo-store/actions/runs/50700820897. O serviço Render está na conta autenticada do usuário, conectado ao GitHub e configurado para publicar commits na `main`. A validação de um deploy automático por novo commit está em andamento. Aguarde a CI passar antes de integrar alterações.
+O workflow `.github/workflows/quality.yml` está preparado para lint, build e testes. Executado com sucesso no GitHub: https://github.com/lzpes/bemo-store/actions/runs/50700820897. O serviço Render está na conta autenticada do usuário, conectado ao GitHub e configurado para publicar commits na `main`. O deploy automático foi comprovado com o commit 3b66526 e o deploy dep-dck7d38m7kps73aenkr0, concluído como Auto-Deploy / Live. Aguarde a CI passar antes de integrar alterações.
 
 ## Onde alterar
 
@@ -36,7 +36,7 @@ O workflow `.github/workflows/quality.yml` está preparado para lint, build e te
 |---|---|
 | Produtos, marcas, preços e fontes | `src/data/catalog.ts` |
 | Inicial e campanhas | `src/pages/Home.tsx` |
-| Identidade e responsividade | `src/styles.css` |
+| Identidade e responsividade | `src/styles.css` e `src/identity.css` |
 | Cabeçalho, menu e rodapé | `src/components/Layout.tsx` |
 | Filtros e pesquisa | `src/pages/Catalog.tsx` |
 | Produto e galeria | `src/pages/Product.tsx` |
