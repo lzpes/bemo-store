@@ -1,0 +1,681 @@
+/* Bemo — identidade 02. Vinho, branco e um acento cítrico. */
+h1,
+h2,
+h3,
+.logo,
+.wordmark,
+.pending-brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+h1,
+h2 {
+  letter-spacing: -0.035em;
+}
+.announcement {
+  background: var(--brand);
+  padding-top: 11px;
+  padding-bottom: 11px;
+  letter-spacing: 0.02em;
+}
+.announcement > span:last-child {
+  color: #fff;
+}
+.header-main {
+  height: 103px;
+}
+.logo {
+  font-size: 61px;
+  letter-spacing: -3px;
+  width: 170px;
+  line-height: 0.85;
+}
+.logo > span:first-child,
+.logo:hover,
+.logo:focus-visible {
+  color: var(--brand);
+}
+.logo-reveal {
+  letter-spacing: -3px;
+  color: var(--brand);
+}
+.bag-count {
+  background: var(--brand);
+  color: white;
+}
+.quick-nav {
+  font-size: 12px;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+.quick-nav > a:first-child {
+  color: var(--brand);
+  font-weight: 650;
+}
+.search {
+  background: var(--surface);
+  border: 0;
+  padding: 12px 15px;
+  max-width: 450px;
+}
+.search input {
+  font-size: 13px;
+}
+.button {
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 0;
+  min-height: 53px;
+  padding: 17px 22px;
+}
+.button.dark {
+  background: var(--brand);
+  color: #fff;
+}
+.button.dark:hover {
+  background: var(--brand-hover);
+}
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.075em;
+  font-weight: 600;
+}
+.hero {
+  grid-template-columns: 1.15fr 1fr;
+  gap: 50px;
+  margin-top: 30px;
+  min-height: 520px;
+}
+.hero-copy {
+  padding-top: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(49px, 5.2vw, 77px);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+  font-weight: 700;
+  margin: 28px 0 22px;
+}
+.hero h1 span {
+  color: var(--brand);
+}
+.hero-description {
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 440px;
+  margin-bottom: 28px;
+}
+.hero-foot {
+  margin-top: auto;
+  width: 100%;
+  max-width: 95%;
+  padding-top: 17px;
+  font-size: 11px;
+}
+.hero-world {
+  background: var(--brand);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 32px;
+  min-height: 520px;
+}
+.world-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 9px;
+  letter-spacing: 0.06em;
+}
+.hero-world h2 {
+  font-family: var(--font-display);
+  font-size: clamp(45px, 4.6vw, 68px);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  margin: 38px 0 30px;
+}
+.hero-world h2 > span {
+  color: var(--accent);
+}
+.world-countries {
+  margin-top: auto;
+}
+.world-countries > a {
+  border-top: 1px solid #8f6270;
+  display: grid;
+  grid-template-columns: 75px 1fr 17px;
+  gap: 12px;
+  align-items: center;
+  padding: 11px 0;
+  font-size: 10px;
+  min-height: 39px;
+}
+.world-countries > a > span:first-child {
+  font-size: 12px;
+  font-weight: 550;
+}
+.world-countries > a > span:nth-child(2) {
+  color: #f2e7eb;
+  font-size: 9px;
+}
+.hero-world a:hover {
+  color: var(--accent);
+}
+.world-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #8f6270;
+  padding-top: 15px;
+  margin-top: 5px;
+  font-size: 11px;
+  font-weight: 550;
+}
+.brand-promise {
+  margin-top: 30px;
+  font-size: 11px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.section-heading h2 {
+  font-size: 36px;
+  letter-spacing: -0.03em;
+}
+.section-heading .eyebrow {
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.product-visual {
+  height: 285px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.photo-pending {
+  background: var(--surface);
+  color: var(--ink);
+}
+.pending-brand {
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.photo-pending small {
+  font-family: "Archivo Variable", sans-serif;
+  font-size: 8px;
+  color: var(--muted);
+}
+.photo-pending > span:nth-last-child(2) {
+  color: var(--muted);
+  opacity: 1;
+}
+.product-meta {
+  font-size: 10px;
+}
+.product-meta > span:first-child {
+  letter-spacing: 0.035em;
+  font-weight: 600;
+}
+.product-card h3 {
+  font-family: "Archivo Variable", sans-serif;
+  font-size: 13px;
+  font-weight: 450;
+  line-height: 1.55;
+}
+.product-bottom strong {
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+.add-button {
+  border-radius: 0;
+  border-color: var(--brand);
+  color: var(--brand);
+}
+.add-button:hover {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: white;
+}
+.image-arrow {
+  color: var(--brand);
+}
+.needs-section {
+  background: var(--surface);
+}
+.needs-intro h2 {
+  font-size: 45px;
+  line-height: 1.03;
+}
+.needs-list h3 {
+  font-size: 25px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+.needs-list > a,
+.needs-list > a:last-child {
+  border-color: #cccacf;
+}
+.need-number {
+  color: var(--brand);
+  font-size: 11px;
+  font-weight: 600;
+}
+.country-block {
+  background: var(--surface);
+  border-left: 3px solid var(--brand);
+  padding: 30px;
+}
+.country-block > p {
+  font-family: var(--font-display);
+  font-size: 45px;
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+}
+.country-block em {
+  color: var(--brand);
+}
+.country-block > a {
+  border-color: var(--line);
+  font-size: 12px;
+}
+.campaign {
+  background: var(--brand);
+  color: white;
+  padding: 39px 42px;
+}
+.campaign .eyebrow {
+  color: var(--accent);
+  font-weight: 500;
+}
+.campaign h2 {
+  font-size: 43px;
+  line-height: 1.06;
+  font-weight: 600;
+  max-width: 100%;
+}
+.campaign .button.dark {
+  background: var(--accent);
+  color: var(--brand);
+}
+.campaign .button.dark:hover {
+  background: #f2fa8e;
+}
+.brand-strip > a {
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+.brand-strip > a:nth-child(3) {
+  font-size: 17px;
+}
+.benefits b {
+  color: var(--brand);
+  font-weight: 600;
+}
+footer {
+  background: var(--brand);
+  color: white;
+}
+.wordmark {
+  font-size: 67px;
+  letter-spacing: -0.055em;
+  font-weight: 700;
+}
+.footer-top h2 {
+  font-family: "Archivo Variable", sans-serif;
+  letter-spacing: 0;
+  font-size: 12px;
+  font-weight: 550;
+}
+.footer-top > div:first-child p {
+  font-size: 14px;
+}
+.footer-brands a,
+.footer-top > div:last-child > a {
+  font-size: 12px;
+}
+.footer-bottom {
+  border-color: #8f6270;
+  color: #f2e7eb;
+}
+.page-intro h1,
+.narrow .page-intro h1 {
+  font-size: 55px;
+  letter-spacing: -0.035em;
+}
+.product-info h1 {
+  font-size: 38px;
+  line-height: 1.15;
+}
+.filters h2,
+.filters legend {
+  font-family: "Archivo Variable", sans-serif;
+  letter-spacing: 0;
+}
+.text-link {
+  font-size: 12px;
+  letter-spacing: 0;
+}
+.category-directory h2 {
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.brand-directory h2 {
+  font-size: 38px;
+  font-weight: 600;
+}
+.menu-panel {
+  background: var(--paper);
+}
+.menu-panel .wordmark {
+  color: var(--brand);
+}
+.menu-panel nav a {
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.menu-dialog::backdrop {
+  background: #211b1e80;
+}
+.menu-bottom {
+  color: var(--muted);
+}
+.toast {
+  background: var(--brand);
+}
+.country-block::after {
+  content: none;
+}
+@media (min-width: 1500px) {
+  .hero {
+    min-height: 560px;
+  }
+  .hero-world {
+    min-height: 560px;
+  }
+  .hero h1 {
+    font-size: 84px;
+  }
+  .hero-world h2 {
+    font-size: 77px;
+  }
+  .hero-foot {
+    margin-top: auto;
+  }
+  .product-visual {
+    height: 330px;
+  }
+}
+@media (max-width: 1100px) {
+  .hero {
+    gap: 30px;
+    grid-template-columns: 1.1fr 1fr;
+  }
+  .hero h1 {
+    font-size: 57px;
+  }
+  .hero-world {
+    padding: 25px;
+    min-height: 480px;
+  }
+  .hero-world h2 {
+    font-size: 57px;
+  }
+  .hero-copy {
+    padding-top: 30px;
+  }
+  .hero-foot {
+    font-size: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .world-heading {
+    font-size: 8px;
+  }
+  .world-countries > a {
+    grid-template-columns: 60px 1fr 17px;
+    gap: 8px;
+  }
+  .world-countries > a > span:nth-child(2) {
+    font-size: 8px;
+  }
+  .product-visual {
+    height: 250px;
+  }
+  .hero-description {
+    font-size: 14px;
+  }
+  .logo {
+    width: 145px;
+    font-size: 56px;
+  }
+  .section-heading h2 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 760px) {
+  .header-main {
+    height: auto;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+  .logo {
+    font-size: 48px;
+    width: auto;
+    letter-spacing: -2px;
+  }
+  .logo-reveal {
+    letter-spacing: -2px;
+  }
+  .search {
+    padding: 11px 12px;
+  }
+  .header-main .search input {
+    font-size: 16px;
+  }
+  .quick-nav {
+    font-size: 11px;
+  }
+  .hero {
+    display: block;
+    margin: 0;
+    min-height: 0;
+  }
+  .hero-copy {
+    padding: 35px 5% 30px;
+  }
+  .hero h1 {
+    font-size: 54px;
+    line-height: 1.02;
+    letter-spacing: -0.04em;
+    margin: 24px 0 20px;
+  }
+  .hero .eyebrow {
+    font-size: 9px;
+  }
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .hero-foot {
+    margin-top: 26px;
+    max-width: 100%;
+    font-size: 10px;
+  }
+  .hero-world {
+    margin: 0 5%;
+    padding: 24px;
+    min-height: 0;
+  }
+  .world-heading {
+    font-size: 8px;
+    gap: 12px;
+  }
+  .hero-world h2 {
+    font-size: 53px;
+    margin: 27px 0 25px;
+  }
+  .world-countries > a {
+    grid-template-columns: 62px 1fr 17px;
+    gap: 9px;
+    padding: 12px 0;
+  }
+  .world-countries > a > span:first-child {
+    font-size: 11px;
+  }
+  .world-countries > a > span:nth-child(2) {
+    font-size: 9px;
+  }
+  .world-link {
+    font-size: 11px;
+    padding-top: 17px;
+  }
+  .brand-promise {
+    margin-top: 25px;
+  }
+  .section-heading h2 {
+    font-size: 29px;
+    line-height: 1.04;
+  }
+  .section-heading .eyebrow {
+    font-size: 8px;
+  }
+  .product-visual {
+    height: 220px;
+  }
+  .pending-brand {
+    font-size: 23px;
+  }
+  .product-card h3 {
+    font-size: 12px;
+  }
+  .product-meta {
+    font-size: 9px;
+  }
+  .product-bottom strong {
+    font-size: 16px;
+  }
+  .photo-pending small {
+    font-size: 7px;
+  }
+  .needs-intro h2 {
+    font-size: 38px;
+  }
+  .needs-list h3 {
+    font-size: 23px;
+  }
+  .country-block {
+    padding: 24px;
+    min-height: 270px;
+  }
+  .country-block > p {
+    font-size: 39px;
+  }
+  .country-block > a {
+    max-width: none;
+    font-size: 11px;
+  }
+  .campaign {
+    padding: 30px 25px;
+  }
+  .campaign h2 {
+    font-size: 33px;
+  }
+  .campaign .eyebrow {
+    font-size: 9px;
+  }
+  .campaign .button {
+    font-size: 11px;
+  }
+  .wordmark {
+    font-size: 58px;
+  }
+  .footer-top > div:first-child p {
+    font-size: 12px;
+  }
+  .footer-brands a,
+  .footer-top > div:last-child > a {
+    font-size: 11px;
+  }
+  .page-intro h1,
+  .narrow .page-intro h1 {
+    font-size: 42px;
+  }
+  .product-info h1 {
+    font-size: 33px;
+  }
+  .brand-directory h2 {
+    font-size: 30px;
+  }
+  .category-directory h2 {
+    font-size: 25px;
+  }
+  .menu-panel nav a {
+    font-size: 25px;
+  }
+}
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 48px;
+  }
+  .hero-world h2 {
+    font-size: 49px;
+  }
+  .world-heading {
+    font-size: 7px;
+  }
+  .world-countries > a > span:nth-child(2) {
+    font-size: 8px;
+  }
+  .pending-brand {
+    font-size: 21px;
+  }
+  .product-visual {
+    height: 200px;
+  }
+  .brand-directory h2 {
+    font-size: 26px;
+  }
+}
+
+/* No celular a vitrine tem prioridade sobre a segunda mensagem de marca. */
+@media (max-width: 760px) {
+  .hero-world {
+    display: none;
+  }
+  .hero-copy {
+    padding: 28px 5% 24px;
+  }
+  .hero h1 {
+    font-size: 47px;
+    margin: 22px 0 18px;
+  }
+  .hero-description {
+    font-size: 13px;
+    margin-bottom: 23px;
+  }
+  .hero-foot {
+    margin-top: 22px;
+  }
+  .brand-promise {
+    margin-top: 0;
+  }
+  .product-meta > span:last-child {
+    font-size: 9px;
+  }
+}
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 43px;
+  }
+}

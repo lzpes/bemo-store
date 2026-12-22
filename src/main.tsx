@@ -1,9 +1,11 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
-import "@fontsource-variable/manrope";
+import "@fontsource-variable/familjen-grotesk";
+import "@fontsource-variable/archivo";
 import App from "./App";
 import "./styles.css";
+import "./identity.css";
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <BrowserRouter>

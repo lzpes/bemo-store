@@ -1,17 +1,22 @@
 @import "tailwindcss";
 @theme {
-  --font-sans: "Manrope Variable", sans-serif;
+  --font-sans: "Archivo Variable", sans-serif;
 }
 :root {
-  font-family: "Manrope Variable", Arial, sans-serif;
-  color: #20221f;
-  background: #faf9f6;
+  font-family: "Archivo Variable", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
   font-synthesis: none;
   font-weight: 400;
-  --ink: #20221f;
-  --orange: #f24b24;
-  --line: #deded5;
-  --paper: #faf9f6;
+  --ink: #211b1e;
+  --brand: #571529;
+  --brand-hover: #752a42;
+  --accent: #e8f35a;
+  --line: #dedde0;
+  --paper: #ffffff;
+  --surface: #f4f4f2;
+  --muted: #626065;
+  --font-display: "Familjen Grotesk Variable", sans-serif;
 }
 * {
   box-sizing: border-box;
@@ -68,14 +73,14 @@ a {
     opacity 0.18s;
 }
 a:hover {
-  color: #b62e10;
+  color: var(--brand-hover);
 }
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 summary:focus-visible {
-  outline: 3px solid #a72d12;
+  outline: 3px solid var(--brand);
   outline-offset: 5px;
 }
 main:focus {
@@ -104,8 +109,8 @@ svg {
   flex-shrink: 0;
 }
 ::selection {
-  background: #f24b24;
-  color: #20221f;
+  background: var(--brand);
+  color: var(--ink);
 }
 .skip-link {
   position: fixed;
@@ -185,7 +190,7 @@ svg {
   opacity: 1;
 }
 .logo > span:first-child {
-  color: var(--orange);
+  color: var(--brand);
 }
 .search {
   display: flex;
@@ -219,7 +224,7 @@ svg {
   min-height: 44px;
 }
 .bag-count {
-  background: var(--orange);
+  background: var(--brand);
   color: var(--ink);
   width: 20px;
   height: 20px;
@@ -266,7 +271,7 @@ svg {
   margin: 24px 0;
 }
 .hero h1 span {
-  color: var(--orange);
+  color: var(--brand);
 }
 .hero-description {
   font-size: 13px;
@@ -305,7 +310,7 @@ svg {
   max-width: 90%;
 }
 .hero-art {
-  background: #d2c5e0;
+  background: var(--surface);
   position: relative;
   min-height: 540px;
   overflow: hidden;
@@ -329,7 +334,7 @@ svg {
   margin-top: -30px;
 }
 .art-type > span {
-  color: #67517a;
+  color: var(--brand);
   white-space: nowrap;
 }
 .art-bottom {
@@ -348,13 +353,13 @@ svg {
   line-height: 0.7;
   font-weight: 850;
   letter-spacing: -15px;
-  color: #20221f;
+  color: var(--ink);
 }
 .art-sticker {
   position: absolute;
   right: 29px;
   top: 30%;
-  background: var(--orange);
+  background: var(--brand);
   padding: 18px 20px;
   font-size: 12px;
   font-weight: 750;
@@ -415,7 +420,7 @@ svg {
   height: 300px;
   display: grid;
   place-items: center;
-  background: #eeeee7;
+  background: var(--surface);
   overflow: hidden;
   position: relative;
 }
@@ -520,8 +525,8 @@ svg {
   border-radius: 2px;
 }
 .add-button:hover {
-  background: var(--orange);
-  border-color: var(--orange);
+  background: var(--brand);
+  border-color: var(--brand);
   color: var(--ink);
 }
 .collection-note {
@@ -535,7 +540,7 @@ svg {
   display: grid;
   grid-template-columns: 1fr 1.35fr;
   gap: 60px;
-  background: #eeeee8;
+  background: var(--surface);
 }
 .needs-intro h2 {
   font-size: 45px;
@@ -580,7 +585,7 @@ svg {
   gap: 24px;
 }
 .country-block {
-  background: #d2c5e0;
+  background: var(--surface);
   padding: 28px;
   display: flex;
   flex-direction: column;
@@ -601,7 +606,7 @@ svg {
 }
 .country-block em {
   font-style: normal;
-  color: #56416e;
+  color: var(--brand);
 }
 .country-block > a {
   font-size: 11px;
@@ -613,7 +618,7 @@ svg {
 }
 .campaign {
   margin: 0 4.5%;
-  background: var(--orange);
+  background: var(--brand);
   position: relative;
   overflow: hidden;
   padding: 46px;
@@ -633,7 +638,7 @@ svg {
   line-height: 1;
   letter-spacing: -25px;
   font-weight: 850;
-  color: #20221f;
+  color: var(--ink);
   transform: rotate(-9deg);
 }
 .campaign .button {
@@ -678,7 +683,7 @@ svg {
 }
 footer {
   background: var(--ink);
-  color: #faf9f6;
+  color: var(--paper);
   padding: 46px 4.5% 18px;
 }
 .footer-top {
@@ -705,7 +710,7 @@ footer {
   margin: 10px 0 24px;
 }
 .footer-top a:hover {
-  color: #ff8a6d;
+  color: var(--accent);
 }
 .footer-brands {
   display: grid;
@@ -749,7 +754,7 @@ footer {
   overflow: hidden;
 }
 .menu-dialog::backdrop {
-  background: #20221f80;
+  background: var(--ink) 80;
   backdrop-filter: blur(2px);
 }
 .menu-panel {
@@ -855,7 +860,7 @@ footer {
   align-items: center;
   gap: 15px;
   padding: 17px 20px;
-  background: #eeeee8;
+  background: var(--surface);
   max-width: 680px;
   margin-bottom: 32px;
 }
@@ -1121,7 +1126,7 @@ summary::-webkit-details-marker {
 }
 .content-panel,
 .checkout-panel {
-  background: #eeeee8;
+  background: var(--surface);
   padding: 35px;
   margin-top: 35px;
 }
@@ -1177,7 +1182,7 @@ summary::-webkit-details-marker {
   justify-content: space-between;
 }
 .brand-directory > a:hover {
-  background: #eeeee8;
+  background: var(--surface);
 }
 .brand-directory h2 {
   font-size: 34px;
@@ -1290,7 +1295,7 @@ summary::-webkit-details-marker {
 }
 .order-summary {
   padding: 26px;
-  background: #eeeee8;
+  background: var(--surface);
   align-self: start;
   position: sticky;
   top: 20px;
@@ -1699,7 +1704,7 @@ summary::-webkit-details-marker {
     font-size: 130px;
     font-weight: 850;
     letter-spacing: -0.08em;
-    color: #78648f;
+    color: var(--brand);
   }
   .campaign {
     margin: 0 5%;
@@ -1853,7 +1858,7 @@ summary::-webkit-details-marker {
   }
   .filters-open {
     display: block;
-    background: #eeeee8;
+    background: var(--surface);
     padding: 20px;
     margin-bottom: 30px;
   }
@@ -2093,7 +2098,7 @@ summary::-webkit-details-marker {
 /* Legibilidade comercial e contraste revisados no navegador. */
 .art-sticker,
 .campaign {
-  color: #10110f;
+  color: var(--ink);
 }
 .search input,
 .catalog-search input {
