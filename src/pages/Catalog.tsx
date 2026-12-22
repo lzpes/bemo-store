@@ -33,7 +33,7 @@ export default function Catalog() {
         (!need || p.need.includes(need)) &&
         (!price || p.price <= Number(price)) &&
         normalized(
-          [p.name, p.brand, p.description, ...p.need].join(" "),
+          [p.name, p.brand, p.country, p.description, ...p.need].join(" "),
         ).includes(normalized(q)),
     )
     .sort((a, b) =>
