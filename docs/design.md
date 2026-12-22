@@ -1,5 +1,7 @@
 # Direção visual da Bemo
 
+> Histórico da primeira versão. A identidade atual está em [identidade-v2.md](identidade-v2.md).
+
 Pesquisa consultada em 20 de dezembro de 2026. As páginas abaixo foram abertas com a ferramenta web. A análise foi feita sobre o conteúdo e a organização comercial disponibilizados; não representa uma auditoria visual por screenshots dessas marcas.
 
 ## Referências e aplicação

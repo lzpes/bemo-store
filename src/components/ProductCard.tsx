@@ -12,21 +12,7 @@ export function ProductVisual({
   large?: boolean;
 }) {
   return (
-    <div
-      className={`product-visual ${large ? "large" : ""}`}
-      style={
-        {
-          "--product-accent":
-            product.brand === "Babaria"
-              ? "#e0c5ed"
-              : product.brand === "BlanX"
-                ? "#bed9ed"
-                : product.brand === "Farmona"
-                  ? "#dde9b7"
-                  : "#e0ddd5",
-        } as React.CSSProperties
-      }
-    >
+    <div className={`product-visual ${large ? "large" : ""}`}>
       {product.image ? (
         <img
           src={product.image}

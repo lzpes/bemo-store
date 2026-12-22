@@ -28,18 +28,16 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">AUTOCUIDADO INTERNACIONAL, SEM COMPLICAÇÃO.</p>
+          <p className="eyebrow">AUTOCUIDADO IMPORTADO. VIDA REAL.</p>
           <h1>
-            Pequenos cuidados.
+            Seu autocuidado
             <br />
-            Um outro
-            <br />
-            <span>nível de rotina.</span>
+            em <span>outro nível.</span>
           </h1>
           <p className="hero-description">
-            Marcas de fora. Necessidades de verdade.
+            Bons produtos de fora para cuidar de você.
             <br />
-            Descubra novos jeitos de cuidar de você.
+            Do primeiro passo ao último cuidado do dia.
           </p>
           <Link className="button dark" to="/catalogo">
             Encontre seu cuidado <ArrowUpRight size={20} />
@@ -49,33 +47,42 @@ export default function Home() {
             <span>para o seu dia a dia.</span>
           </div>
         </div>
-        <div
-          className="hero-art"
-          aria-label="Manifesto visual Bemo: cuide de você, do seu jeito"
+        <aside
+          className="hero-world"
+          aria-label="Marcas internacionais da Bemo"
         >
-          <span className="art-top">CUIDADOS PARA TODOS OS DIAS</span>
-          <div className="art-type">
-            cuide
+          <div className="world-heading">
+            <span>DE LÁ DE FORA</span>
+            <span>PARA O SEU DIA A DIA</span>
+          </div>
+          <h2>
+            O cuidado
             <br />
-            <span>de você.</span>
-          </div>
-          <div className="art-bottom">
-            <span>
-              DO SEU JEITO.
-              <br />
-              NO SEU TEMPO.
-            </span>
-            <span className="art-symbol" aria-hidden="true">
-              b.
-            </span>
-          </div>
-          <div className="art-sticker">
-            Um mundo
+            não tem
             <br />
-            de cuidados.
-            <ArrowUpRight size={26} />
+            <span>fronteiras.</span>
+          </h2>
+          <div className="world-countries">
+            <Link to="/catalogo?q=Espanha">
+              <span>Espanha</span>
+              <span>Babaria · Instituto Español</span>
+              <ArrowUpRight size={17} />
+            </Link>
+            <Link to="/catalogo?q=It%C3%A1lia">
+              <span>Itália</span>
+              <span>BlanX</span>
+              <ArrowUpRight size={17} />
+            </Link>
+            <Link to="/catalogo?q=Pol%C3%B4nia">
+              <span>Polônia</span>
+              <span>Farmona · Bielenda · Tołpa</span>
+              <ArrowUpRight size={17} />
+            </Link>
           </div>
-        </div>
+          <Link className="world-link" to="/marcas">
+            Conheça as seis marcas <ArrowRight size={18} />
+          </Link>
+        </aside>
       </section>
       <div className="brand-promise">
         <span>Boas marcas, novas possibilidades.</span>
@@ -85,8 +92,8 @@ export default function Home() {
       <section className="section">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">CONHEÇA O NOSSO PRIMEIRO CATÁLOGO</p>
-            <h2>De fora para a sua rotina.</h2>
+            <p className="eyebrow">O PRIMEIRO CATÁLOGO BEMO</p>
+            <h2>Bons cuidados. Novas descobertas.</h2>
           </div>
           <Link className="text-link" to="/catalogo">
             Ver todos os produtos <ArrowRight size={18} />
@@ -169,7 +176,7 @@ export default function Home() {
         </div>
       </section>
       <section className="campaign">
-        <p className="eyebrow">O ESSENCIAL PODE SER EXTRAORDINÁRIO.</p>
+        <p className="eyebrow">CUIDAR DE VOCÊ CABE NO DIA.</p>
         <h2>
           Seu dia já tem muita coisa.
           <br />
@@ -178,9 +185,6 @@ export default function Home() {
         <Link className="button dark" to="/catalogo?ate=50">
           Explore cuidados até R$ 50 <ArrowUpRight size={19} />
         </Link>
-        <span className="campaign-mark" aria-hidden="true">
-          b.
-        </span>
       </section>
       <section className="section brands-section">
         <div className="section-heading">
