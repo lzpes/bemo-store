@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { ArrowUpRight, Plus } from "lucide-react";
 import { Link } from "react-router-dom";
 import type { Product } from "../data/catalog";
@@ -7,30 +8,43 @@ export const money = (n: number) =>
 export function ProductVisual({
   product,
   large = false,
+  src = product.image,
+  priority = false,
 }: {
   product: Product;
   large?: boolean;
+  src?: string;
+  priority?: boolean;
 }) {
+  const [failed, setFailed] = useState<string>();
   return (
     <div className={`product-visual ${large ? "large" : ""}`}>
-      {product.image ? (
+      {src && failed !== src ? (
         <img
-          src={product.image}
+          src={src}
+          onError={() => setFailed(src)}
+          decoding="async"
+          sizes={
+            large
+              ? "(max-width: 760px) 90vw, 50vw"
+              : "(max-width: 760px) 45vw, 25vw"
+          }
+          srcSet={`${src.replace(".webp", "-480.webp")} 480w, ${src} 960w`}
           alt={`Embalagem original de ${product.name}`}
-          loading="lazy"
-          width="400"
-          height="480"
+          loading={priority ? "eager" : "lazy"}
+          width="960"
+          height="1100"
         />
       ) : (
         <div className="photo-pending">
           <span className="pending-brand">{product.brand}</span>
           <span className="pending-line" />
           <span>
-            Fotografia oficial
+            Fotografia
             <br />
-            em preparação
+            indisponível
           </span>
-          <small>PRODUTO REAL · IMAGEM PENDENTE</small>
+          <small>CONSULTE OS DETALHES DO PRODUTO</small>
         </div>
       )}
     </div>
@@ -53,8 +67,9 @@ export default function ProductCard({ product }: { product: Product }) {
         <span>{product.country}</span>
       </div>
       <h3>
-        <Link to={`/produto/${product.id}`}>{product.name}</Link>
+        <Link to={`/produto/${product.id}`}>{product.displayName}</Link>
       </h3>
+      <p className="product-size">{product.size}</p>
       <div className="product-bottom">
         <div>
           <strong>{money(product.price)}</strong>

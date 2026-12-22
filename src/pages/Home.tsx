@@ -105,8 +105,8 @@ export default function Home() {
           ))}
         </div>
         <p className="collection-note">
-          Catálogo em validação. Fotos oficiais em preparação; preços estimados
-          e disponibilidade demonstrativa.
+          Fotografias reais das embalagens. Catálogo em validação; preços
+          estimados e disponibilidade demonstrativa.
         </p>
       </section>
       <section className="needs-section">

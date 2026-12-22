@@ -5,7 +5,7 @@ Protótipo demonstrativo de e-commerce brasileiro multimarcas de autocuidado imp
 ## Entrega
 
 - [Identidade e referências](docs/identidade-v2.md)
-- [Catálogo oficial e pendências de fotos](docs/catalogo.md)
+- [Catálogo e fontes dos produtos](docs/catalogo.md)
 - [Publicação no GitHub e Render](docs/publicacao.md)
 - [Resultados dos testes](docs/qualidade.md)
 - [Revisão visual crítica](docs/revisao-design.md)
@@ -45,7 +45,7 @@ O workflow `.github/workflows/quality.yml` está preparado para lint, build e te
 | Rotas | `src/App.tsx` |
 | Hospedagem e SPA | `render.yaml` |
 
-Para fotos autorizadas, salve WebP/AVIF em `public/images/` e preencha `image` e `images` no catálogo com `/images/arquivo.webp`. A galeria gera miniaturas quando há fotos. Preserve produto, embalagem, proporção e direitos de uso. Atualmente não há fotografias: os espaços reservados são explícitos, e esta é uma pendência de acabamento.
+Para fotos autorizadas, salve WebP/AVIF em `public/images/` e preencha `image` e `images` no catálogo com `/images/arquivo.webp`. A galeria gera miniaturas quando há fotos. Preserve produto, embalagem, proporção e direitos de uso. As seis referências têm fotos reais em WebP responsivo; Babaria tem frente e verso. Procedência e direitos comerciais a confirmar em docs/imagens-pesquisa-a.md e docs/imagens-pesquisa-b.md.
 
 Preços estimados; não criar avaliações, vendas, estoque ou descontos fictícios. `Novidades` apresenta candidatos à estreia; `Ofertas` informa ausência de promoções. Necessidades sem produtos têm estado vazio. Não classificar limpadores faciais para acne corporal.
 

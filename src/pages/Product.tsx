@@ -28,34 +28,30 @@ export default function Product() {
       </div>
       <div className="product-detail">
         <div className="gallery">
-          {photos.length ? (
-            <div className="product-visual large">
-              <img
-                src={photos[active] || photos[0]}
-                alt={`${product.name} — fotografia ${active + 1}`}
-                width="600"
-                height="650"
-              />
-            </div>
-          ) : (
-            <ProductVisual large product={product} />
-          )}
+          <ProductVisual
+            key={product.id}
+            large
+            priority
+            product={product}
+            src={photos[active] || photos[0]}
+          />
           <div className="thumbnails">
-            {photos.map((src, i) => (
-              <button
-                key={src}
-                className={i === active ? "selected" : ""}
-                onClick={() => setActive(i)}
-                aria-label={`Ver fotografia ${i + 1}`}
-                aria-pressed={i === active}
-              >
-                <img src={src} alt="" width="70" height="80" />
-              </button>
-            ))}
+            {photos.length > 1 &&
+              photos.map((src, i) => (
+                <button
+                  key={src}
+                  className={i === active ? "selected" : ""}
+                  onClick={() => setActive(i)}
+                  aria-label={`Ver fotografia ${i + 1}`}
+                  aria-pressed={i === active}
+                >
+                  <img src={src} alt="" width="70" height="80" loading="lazy" />
+                </button>
+              ))}
           </div>
           <p className="collection-note">
             {photos.length
-              ? "Fotografias da embalagem original."
+              ? "Fotografias reais da embalagem. Consulte a fonte do produto abaixo."
               : "Fotografia oficial pendente de autorização de uso."}
           </p>
         </div>

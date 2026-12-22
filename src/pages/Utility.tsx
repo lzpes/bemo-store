@@ -316,7 +316,7 @@ export function Support() {
           ],
           [
             "Os produtos são reais?",
-            "Sim. O catálogo reúne produtos identificados em fontes oficiais. Você pode acessar essas fontes em cada página de produto. Fotografias, disponibilidade e regularização para venda no Brasil ainda estão em validação.",
+            "Sim. O catálogo reúne produtos identificados em fontes oficiais. Você pode acessar essas fontes em cada página de produto. As fotos mostram as embalagens reais. Disponibilidade e regularização para venda no Brasil ainda estão em validação.",
           ],
           [
             "Os preços estão confirmados?",

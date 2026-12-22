@@ -3,6 +3,8 @@ export type Product = {
   brand: string;
   name: string;
   country: string;
+  displayName: string;
+  size: string;
   price: number;
   need: string[];
   description: string;
@@ -17,6 +19,8 @@ export type Product = {
 export const products: Product[] = [
   {
     id: "nivelazione-pes",
+    displayName: "Antitranspirante roll-on para os pés",
+    size: "50 ml",
     brand: "Farmona",
     name: "Nivelazione Aktywny antyperspirant do stóp",
     country: "Polônia",
@@ -35,11 +39,13 @@ export const products: Product[] = [
       "50 ml • Linha Nivelazione • Não indicado para aplicação nos calçados. Produto candidato; importação e regularização no Brasil ainda não validadas.",
     source:
       "https://farmona.pl/sklep/nasze-marki/aktywny-antyperspirant-do-stop",
-    image: "",
-    images: [],
+    image: "/images/nivelazione-pes.webp",
+    images: ["/images/nivelazione-pes.webp"],
   },
   {
     id: "babaria-avena",
+    displayName: "Desodorante roll-on de aveia",
+    size: "50 ml",
     brand: "Babaria",
     name: "Desodorante roll-on de avena",
     country: "Espanha",
@@ -57,11 +63,13 @@ export const products: Product[] = [
     details:
       "50 ml • Uso nas axilas • A composição atual deve ser conferida no rótulo. Disponibilidade apenas demonstrativa.",
     source: "https://babaria.es/producto/desodorante-roll-on-avena/",
-    image: "",
-    images: [],
+    image: "/images/babaria-avena.webp",
+    images: ["/images/babaria-avena.webp", "/images/babaria-avena-back.webp"],
   },
   {
     id: "instituto-aloe",
+    displayName: "Desodorante roll-on Aloe Vera",
+    size: "75 ml",
     brand: "Instituto Español",
     name: "Desodorante Roll-on Aloe Vera",
     country: "Espanha",
@@ -80,11 +88,13 @@ export const products: Product[] = [
       "75 ml • Uso nas axilas • Não substitui avaliação profissional para transpiração persistente ou alterações da pele.",
     source:
       "https://institutoespanol.com/producto/desodorante-roll-on-aloe-vera/",
-    image: "",
-    images: [],
+    image: "/images/instituto-aloe.webp",
+    images: ["/images/instituto-aloe.webp"],
   },
   {
     id: "blanx-whitening",
+    displayName: "Creme dental Whitening",
+    size: "75 ml",
     brand: "BlanX",
     name: "BlanX Whitening",
     country: "Itália",
@@ -102,18 +112,20 @@ export const products: Product[] = [
     details:
       "75 ml • 1450 ppm de flúor conforme a fórmula oficial consultada • Não equivale a clareamento odontológico.",
     source: "https://www.blanx.com/blanx-whitening",
-    image: "",
-    images: [],
+    image: "/images/blanx-whitening.webp",
+    images: ["/images/blanx-whitening.webp"],
   },
   {
     id: "bielenda-sebio",
+    displayName: "Gel de limpeza facial Sebio Derm",
+    size: "200 g",
     brand: "Bielenda",
     name: "Supremelab Sebio Derm Łagodny żel do mycia twarzy",
     country: "Polônia",
     price: 69.9,
     need: ["Oleosidade e limpeza facial"],
     description:
-      "Gel de limpeza facial da linha Bielenda Professional Supremelab Sebio Derm. Versão de 190 g identificada no catálogo oficial do grupo.",
+      "Gel de limpeza facial da linha Bielenda Professional Supremelab Sebio Derm. Versão de 200 g, conforme o catálogo oficial Supremelab de 2026.",
     benefits: [
       "Limpeza da pele do rosto.",
       "Linha destinada pela marca a pele mista e oleosa.",
@@ -122,14 +134,16 @@ export const products: Product[] = [
     usage:
       "Siga as instruções do rótulo original. Detalhamento do modo de uso pendente de validação com o fornecedor antes da venda.",
     details:
-      "190 g • Uso facial • Não anunciado como tratamento de acne nem como produto para acne corporal. Fórmula e rotulagem brasileira pendentes.",
+      "200 g • Uso facial • Não anunciado como tratamento de acne nem como produto para acne corporal. Fórmula e rotulagem brasileira pendentes.",
     source:
       "https://bielenda.com/supremelab-sebio-derm-lagodny-zel-do-mycia-twarzy-z-kompleksem-antybakteryjnym-190-g",
-    image: "",
-    images: [],
+    image: "/images/bielenda-sebio.webp",
+    images: ["/images/bielenda-sebio.webp"],
   },
   {
     id: "tolpa-sebio",
+    displayName: "Gel de limpeza facial microesfoliante",
+    size: "150 ml",
     brand: "Tołpa",
     name: "Dermo Face Sebio Mikrozłuszczający żel peelingujący do mycia twarzy",
     country: "Polônia",
@@ -148,8 +162,8 @@ export const products: Product[] = [
       "150 ml • Tubo • Uso facial • Não indicado aqui para acne corporal. Consulte o rótulo atualizado e interrompa o uso em caso de irritação.",
     source:
       "https://bielenda.com/tolpa-sebio-zel-do-mycia-twarzy-peelingujacy-150-ml",
-    image: "",
-    images: [],
+    image: "/images/tolpa-sebio.webp",
+    images: ["/images/tolpa-sebio.webp"],
   },
 ];
 
