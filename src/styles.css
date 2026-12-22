@@ -309,66 +309,6 @@ svg {
   font-size: 9px;
   max-width: 90%;
 }
-.hero-art {
-  background: var(--surface);
-  position: relative;
-  min-height: 540px;
-  overflow: hidden;
-  padding: 30px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-.art-top {
-  font-size: 9px;
-  letter-spacing: 0.14em;
-  font-weight: 700;
-}
-.art-type {
-  font-size: clamp(60px, 7.8vw, 116px);
-  letter-spacing: -0.085em;
-  font-weight: 800;
-  line-height: 0.95;
-  transform: rotate(-7deg);
-  padding-bottom: 6px;
-  margin-top: -30px;
-}
-.art-type > span {
-  color: var(--brand);
-  white-space: nowrap;
-}
-.art-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-}
-.art-bottom > span:first-child {
-  font-size: 9px;
-  line-height: 1.8;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-}
-.art-symbol {
-  font-size: 150px;
-  line-height: 0.7;
-  font-weight: 850;
-  letter-spacing: -15px;
-  color: var(--ink);
-}
-.art-sticker {
-  position: absolute;
-  right: 29px;
-  top: 30%;
-  background: var(--brand);
-  padding: 18px 20px;
-  font-size: 12px;
-  font-weight: 750;
-  line-height: 1.35;
-  transform: rotate(7deg);
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-}
 .brand-promise {
   display: flex;
   justify-content: space-between;
@@ -630,17 +570,6 @@ svg {
   z-index: 1;
   max-width: 75%;
 }
-.campaign-mark {
-  position: absolute;
-  right: 40px;
-  bottom: -35px;
-  font-size: 260px;
-  line-height: 1;
-  letter-spacing: -25px;
-  font-weight: 850;
-  color: var(--ink);
-  transform: rotate(-9deg);
-}
 .campaign .button {
   position: relative;
   z-index: 1;
@@ -754,7 +683,7 @@ footer {
   overflow: hidden;
 }
 .menu-dialog::backdrop {
-  background: var(--ink) 80;
+  background: #211b1e80;
   backdrop-filter: blur(2px);
 }
 .menu-panel {
@@ -1356,9 +1285,6 @@ summary::-webkit-details-marker {
   .hero {
     min-height: 650px;
   }
-  .hero-art {
-    min-height: 620px;
-  }
   .hero-copy {
     padding-top: 55px;
   }
@@ -1381,13 +1307,6 @@ summary::-webkit-details-marker {
   .page {
     padding-top: 35px;
   }
-  .art-type {
-    font-size: 145px;
-  }
-  .art-sticker {
-    font-size: 16px;
-    padding: 24px;
-  }
 }
 @media (max-width: 1100px) {
   .header-main {
@@ -1403,9 +1322,6 @@ summary::-webkit-details-marker {
   .hero {
     min-height: 490px;
   }
-  .hero-art {
-    min-height: 490px;
-  }
   .hero h1 {
     font-size: 53px;
   }
@@ -1414,17 +1330,6 @@ summary::-webkit-details-marker {
   }
   .hero-copy {
     padding-top: 25px;
-  }
-  .art-type {
-    font-size: 86px;
-  }
-  .art-sticker {
-    right: 18px;
-    padding: 13px;
-    font-size: 10px;
-  }
-  .art-symbol {
-    font-size: 120px;
   }
   .product-visual {
     height: 250px;
@@ -1555,25 +1460,6 @@ summary::-webkit-details-marker {
     max-width: 100%;
     margin-top: 27px;
   }
-  .hero-art {
-    min-height: 370px;
-    margin: 0 5%;
-    padding: 24px;
-  }
-  .art-type {
-    font-size: 87px;
-    max-width: 350px;
-    margin-top: 0;
-  }
-  .art-sticker {
-    right: 22px;
-    top: 35%;
-    font-size: 11px;
-    padding: 16px;
-  }
-  .art-symbol {
-    font-size: 104px;
-  }
   .brand-promise {
     padding: 20px 5%;
     margin-top: 20px;
@@ -1696,16 +1582,6 @@ summary::-webkit-details-marker {
     max-width: 180px;
     font-size: 10px;
   }
-  .country-block::after {
-    content: "b.";
-    position: absolute;
-    right: 30px;
-    bottom: 25px;
-    font-size: 130px;
-    font-weight: 850;
-    letter-spacing: -0.08em;
-    color: var(--brand);
-  }
   .campaign {
     margin: 0 5%;
     padding: 30px 25px;
@@ -1717,9 +1593,6 @@ summary::-webkit-details-marker {
   }
   .campaign .eyebrow {
     font-size: 7px;
-  }
-  .campaign-mark {
-    display: none;
   }
   .campaign .button {
     font-size: 10px;
@@ -2050,16 +1923,6 @@ summary::-webkit-details-marker {
   .hero h1 {
     font-size: 47px;
   }
-  .hero-art {
-    min-height: 330px;
-  }
-  .art-type {
-    font-size: 74px;
-  }
-  .art-sticker {
-    font-size: 9px;
-    right: 17px;
-  }
   .product-visual,
   .catalog-grid .product-visual {
     height: 195px;
@@ -2096,7 +1959,7 @@ summary::-webkit-details-marker {
   }
 }
 /* Legibilidade comercial e contraste revisados no navegador. */
-.art-sticker,
+
 .campaign {
   color: var(--ink);
 }
@@ -2191,10 +2054,5 @@ summary::-webkit-details-marker {
   .footer-bottom,
   .footer-bottom p {
     font-size: 9px;
-  }
-}
-@media (max-width: 1100px) {
-  .art-sticker {
-    display: none;
   }
 }
