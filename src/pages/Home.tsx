@@ -2,223 +2,109 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import ProductCard from "../components/ProductCard";
 import { brands, products } from "../data/catalog";
-const needs = [
-  [
-    "01",
-    "Mais frescor, menos preocupação.",
-    "Mau odor corporal",
-    "Corpo & frescor",
-  ],
-  [
-    "02",
-    "Pele limpa. Rotina leve.",
-    "Oleosidade e limpeza facial",
-    "Rosto & limpeza",
-  ],
-  [
-    "03",
-    "Um cuidado a cada passo.",
-    "Chulé e odor nos calçados",
-    "Pés & conforto",
-  ],
-  ["04", "Seu sorriso, todos os dias.", "Dentes amarelados", "Higiene bucal"],
+
+const departments = [
+  ["Corpo e desodorantes", "Mau odor corporal"],
+  ["Limpeza facial", "Oleosidade e limpeza facial"],
+  ["Cuidados com os pés", "Chulé e odor nos calçados"],
+  ["Higiene bucal", "Dentes amarelados"],
 ];
+
 export default function Home() {
   return (
-    <>
-      <section className="hero">
-        <div className="hero-copy">
-          <p className="eyebrow">AUTOCUIDADO IMPORTADO. VIDA REAL.</p>
-          <h1>
-            Seu autocuidado
-            <br />
-            em <span>outro nível.</span>
-          </h1>
-          <p className="hero-description">
-            Bons produtos de fora para cuidar de você.
-            <br />
-            Do primeiro passo ao último cuidado do dia.
-          </p>
-          <Link className="button dark" to="/catalogo">
-            Encontre seu cuidado <ArrowUpRight size={20} />
-          </Link>
-          <div className="hero-foot">
-            <span>Da Polônia, Espanha e Itália</span>
-            <span>para o seu dia a dia.</span>
-          </div>
+    <div className="storefront">
+      <div className="store-welcome">
+        <div>
+          <h1>Autocuidado para o dia a dia.</h1>
+          <p>Produtos de marcas da Espanha, Itália e Polônia.</p>
         </div>
-        <aside
-          className="hero-world"
-          aria-label="Marcas internacionais da Bemo"
-        >
-          <div className="world-heading">
-            <span>DE LÁ DE FORA</span>
-            <span>PARA O SEU DIA A DIA</span>
-          </div>
-          <h2>
-            O cuidado
-            <br />
-            não tem
-            <br />
-            <span>fronteiras.</span>
-          </h2>
-          <div className="world-countries">
-            <Link to="/catalogo?q=Espanha">
-              <span>Espanha</span>
-              <span>Babaria · Instituto Español</span>
-              <ArrowUpRight size={17} />
-            </Link>
-            <Link to="/catalogo?q=It%C3%A1lia">
-              <span>Itália</span>
-              <span>BlanX</span>
-              <ArrowUpRight size={17} />
-            </Link>
-            <Link to="/catalogo?q=Pol%C3%B4nia">
-              <span>Polônia</span>
-              <span>Farmona · Bielenda · Tołpa</span>
-              <ArrowUpRight size={17} />
-            </Link>
-          </div>
-          <Link className="world-link" to="/marcas">
-            Conheça as seis marcas <ArrowRight size={18} />
-          </Link>
-        </aside>
-      </section>
-      <div className="brand-promise">
-        <span>Boas marcas, novas possibilidades.</span>
-        <span>Autocuidado para todos os dias.</span>
-        <span>Preços estimados de R$ 39,90 a R$ 69,90.</span>
+        <Link to="/sobre" className="store-about">
+          Conheça a bemo. <ArrowUpRight size={16} />
+        </Link>
       </div>
-      <section className="section">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">O PRIMEIRO CATÁLOGO BEMO</p>
-            <h2>Bons cuidados. Novas descobertas.</h2>
-          </div>
-          <Link className="text-link" to="/catalogo">
-            Ver todos os produtos <ArrowRight size={18} />
+      <nav className="store-departments" aria-label="Departamentos">
+        {departments.map(([label, need]) => (
+          <Link
+            key={need}
+            to={`/catalogo?necessidade=${encodeURIComponent(need)}`}
+          >
+            {label}
+            <ArrowUpRight size={16} />
+          </Link>
+        ))}
+      </nav>
+      <section className="store-shelf" aria-labelledby="selection-title">
+        <div className="store-shelf-heading">
+          <h2 id="selection-title">Explore a seleção</h2>
+          <Link to="/catalogo">
+            Ver tudo <ArrowRight size={16} />
           </Link>
         </div>
-        <div className="product-grid home-grid">
-          {products.slice(0, 4).map((p) => (
-            <ProductCard key={p.id} product={p} />
+        <div className="product-grid storefront-grid">
+          {products.map((product) => (
+            <ProductCard key={product.id} product={product} />
           ))}
         </div>
         <p className="collection-note">
-          Fotografias reais das embalagens. Catálogo em validação; preços
-          estimados e disponibilidade demonstrativa.
+          Catálogo demonstrativo · preços estimados · compras desativadas.
         </p>
       </section>
-      <section className="needs-section">
-        <div className="needs-intro">
-          <p className="eyebrow">COMECE PELO QUE VOCÊ PRECISA</p>
-          <h2>
-            Qual cuidado
-            <br />
-            faz falta hoje?
-          </h2>
-          <p>
-            Você não precisa conhecer a marca.
-            <br />
-            Só saber por onde quer começar.
-          </p>
-          <Link className="text-link" to="/categorias">
-            Explore todas as necessidades <ArrowRight size={18} />
-          </Link>
-        </div>
-        <div className="needs-list">
-          {needs.map(([n, title, need, label]) => (
-            <Link
-              key={n}
-              to={`/catalogo?necessidade=${encodeURIComponent(need)}`}
-            >
-              <span className="need-number">{n}</span>
-              <div>
-                <span>{label}</span>
-                <h3>{title}</h3>
-              </div>
-              <ArrowUpRight />
-            </Link>
-          ))}
-        </div>
-      </section>
-      <section className="section international">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">NOVOS HÁBITOS, NOVAS DESCOBERTAS</p>
-            <h2>
-              Seu próximo cuidado
-              <br />
-              pode vir de longe.
-            </h2>
-          </div>
-          <Link className="text-link" to="/novidades">
-            Conheça as novidades <ArrowRight size={18} />
-          </Link>
-        </div>
-        <div className="international-grid">
-          <div className="country-block">
-            <span>UM OLHAR PARA O MUNDO.</span>
-            <p>
-              Um cuidado
-              <br />
-              bem perto
-              <br />
-              <em>de você.</em>
-            </p>
-            <Link to="/marcas">
-              Conheça as marcas <ArrowUpRight />
-            </Link>
-          </div>
-          {products.slice(4).map((p) => (
-            <ProductCard key={p.id} product={p} />
-          ))}
-        </div>
-      </section>
-      <section className="campaign">
-        <p className="eyebrow">CUIDAR DE VOCÊ CABE NO DIA.</p>
-        <h2>
-          Seu dia já tem muita coisa.
-          <br />
-          Seu cuidado pode ser simples.
-        </h2>
-        <Link className="button dark" to="/catalogo?ate=50">
-          Explore cuidados até R$ 50 <ArrowUpRight size={19} />
+      <section className="routine-shelf" aria-labelledby="facial-title">
+        <Link
+          className="routine-photo"
+          to="/produto/bielenda-sebio"
+          aria-label="Conhecer gel de limpeza facial Bielenda Sebio Derm"
+        >
+          <img
+            src="/images/bielenda-routine.webp"
+            alt="Gel de limpeza Bielenda Supremelab Sebio Derm sobre uma superfície de vidro"
+            width="666"
+            height="1000"
+            loading="lazy"
+          />
+          <span>
+            Bielenda Professional <ArrowUpRight size={18} />
+          </span>
         </Link>
-      </section>
-      <section className="section brands-section">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">BONS NOMES. NOVAS DESCOBERTAS.</p>
-            <h2>Um mundo de marcas.</h2>
+        <div className="routine-products">
+          <div className="store-shelf-heading">
+            <div>
+              <span className="routine-category">ROSTO</span>
+              <h2 id="facial-title">Na rotina de limpeza</h2>
+            </div>
+            <Link
+              to="/catalogo?necessidade=Oleosidade%20e%20limpeza%20facial"
+              aria-label="Ver todos os produtos de limpeza facial"
+            >
+              <ArrowRight size={20} />
+            </Link>
           </div>
-          <Link className="text-link" to="/marcas">
-            Ver marcas <ArrowRight size={18} />
+          <div className="product-grid routine-grid">
+            {products.slice(4).map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="store-brands" aria-labelledby="brands-title">
+        <div className="store-shelf-heading">
+          <h2 id="brands-title">Compre por marca</h2>
+          <Link to="/marcas">
+            Todas as marcas <ArrowRight size={16} />
           </Link>
         </div>
-        <div className="brand-strip">
-          {brands.map((b) => (
-            <Link key={b} to={`/catalogo?marca=${encodeURIComponent(b)}`}>
-              {b}
-              <ArrowUpRight size={16} />
+        <div className="store-brand-links">
+          {brands.map((brand) => (
+            <Link
+              key={brand}
+              to={`/catalogo?marca=${encodeURIComponent(brand)}`}
+            >
+              {brand}
+              <ArrowUpRight size={14} />
             </Link>
           ))}
         </div>
       </section>
-      <section className="benefits">
-        <div>
-          <b>01 / Internacional</b>
-          <p>Marcas reais de diferentes países.</p>
-        </div>
-        <div>
-          <b>02 / Descomplicado</b>
-          <p>Encontre produtos pela sua necessidade.</p>
-        </div>
-        <div>
-          <b>03 / Transparente</b>
-          <p>Informação clara, desde o primeiro cuidado.</p>
-        </div>
-      </section>
-    </>
+    </div>
   );
 }
