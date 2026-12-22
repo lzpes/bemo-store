@@ -1,44 +1,29 @@
-# Revisão crítica de design
+# Revisão crítica de design — V2
 
-Revisão especializada em 20/12/2026, baseada em Home.tsx, Layout.tsx e styles.css e complementada pela inspeção visual dos screenshots reais produzidos pelo agente principal: início e catálogo mobile/tablet, produto mobile e sacola preenchida mobile/tablet em `docs/screenshots/`. A tentativa inicial deste revisor de capturar imagens no sandbox falhou, mas isso foi superado pelas capturas compartilhadas.
+Revisão especializada em 20/12/2026. Substitui a avaliação da identidade V1 (laranja, lavanda e Manrope), rejeitada pelo usuário. A avaliação abaixo considera somente as capturas atuais inspecionadas com view_image: docs/screenshots/desktop-previa.png, mobile-inicio.png e tablet-inicio.png. A captura desktop mostra a primeira tela; mobile e tablet mostram a página inicial completa.
 
-## Resultado
+## Resultado da inspeção
 
-A composição tem direção coerente: hierarquia tipográfica forte, grid sem cartões arredondados, navegação comercial, fundo claro, vitrine por necessidade e campanha com cor própria. O hero gráfico editorial evita uma embalagem fictícia e oferece identidade durante a validação de direitos fotográficos.
+A V2 mantém um sistema visual mais concentrado: vinho #571529 na marca, botões, campanha e rodapé; cítrico #E8F35A em ênfases e campanha; branco predominante; neutro #F4F4F2 nas áreas de apoio; tinta #211B1E. A repetição do vinho conecta os elementos sem depender de vários fundos pastel. O cítrico ganha presença porque aparece em poucos lugares.
 
-O resultado ainda é um protótipo comercial com catálogo incompleto visualmente. Placeholders tipográficos não demonstram qualidade de fotografia, escala de embalagem ou legibilidade do produto em vitrine. Não descrever esse estado como e-commerce visualmente finalizado. Também não confundir fonte oficial da fotografia com autorização de republicação.
+Familjen Grotesk 700 acrescenta caráter visível à marca e aos títulos, enquanto Archivo sustenta a leitura comercial. Os títulos têm hierarquia clara e as palavras principais não estão cobertas por stickers ou ornamentos. Não foram observadas colisões ou recortes de texto nas três capturas. A marca completa aparece no mobile e o símbolo b aparece nos estados estáticos desktop e tablet; a animação não pode ser aprovada por uma imagem estática.
 
-## Problemas encontrados e enviados ao agente principal
+As vitrines mobile mantêm duas colunas e preços alinhados. Nomes extensos quebram em múltiplas linhas sem truncamento aparente. A separação entre produto, preço e botão de adicionar é clara. As seções por necessidade continuam compreensíveis e o rodapé prioriza as marcas, conforme o briefing. No tablet, a passagem de duas colunas do hero para quatro produtos em vitrine produz boa continuidade de largura.
 
-1. CSS no breakpoint máximo de 1100px: `grid-template-columns:180px minmax(0,1fr))` tem um parêntese extra. O navegador ignora essa declaração; corrigir e testar tablet.
-2. Conta e sacola usam texto escondido nesse breakpoint e não tinham `aria-label` no código inspecionado. Ícones Lucide não fornecem nome acessível confiável; adicionar rótulos nos links.
-3. Muitos textos comerciais estão entre 8 e 11px. O aviso individual de foto pendente está entre 5 e 6px. A estilização é delicada demais para leitura confortável; aumentar sobretudo avisos, metadados, filtros e textos de navegação. O aviso geral da coleção ajuda, mas não substitui leitura acessível dos estados.
-4. O verde acinzentado do hero e o lilás do bloco internacional são acentos adicionais à proposta original. São aceitáveis em blocos editoriais, porém documentar os tokens finais e manter o laranja como principal reconhecimento da Bemo.
-5. O hero usa inglês em “THE EVERYDAY CARE CLUB”. Sem um clube real, a expressão pode criar expectativa desnecessária. Preferir uma assinatura em português e sem benefício implícito.
+## Pontos que ainda merecem ajuste
 
-## Restrições fotográficas
+1. **Ritmo comercial no mobile.** O título principal e o painel vinho repetem uma mensagem de apresentação antes dos produtos. Na captura de 390px, o início da vitrine aparece somente depois de aproximadamente 1.300px de rolagem. Encurtar o painel secundário ou deslocar a vitrine para antes dele aproximaria o primeiro produto da entrada na loja. A implementação atual é navegável; essa é uma oportunidade de priorização comercial.
+2. **Fotografias continuam pendentes.** Os seis placeholders neutros deixam a informação honesta, mas a repetição tipográfica não transmite variedade de embalagem nem permite avaliar a qualidade da apresentação dos produtos. A identidade pode ser revisada neste estado, porém o acabamento comercial fotográfico permanece incompleto. Validar autorização, correspondência com SKU, proporções e carregamento quando as imagens forem incorporadas.
+3. **Microtextos.** Origem da marca, avisos em caixa alta nos placeholders e alguns textos auxiliares continuam visualmente pequenos nas capturas. O conteúdo principal e os preços são legíveis. Uma próxima revisão deve aumentar sobretudo informação que o consumidor precisa ler para entender o estado demonstrativo. Uma auditoria de contraste aprovada não mede conforto de leitura.
 
-Os placeholders são honestos e preferíveis à fabricação de embalagem. Contudo, a repetição de seis painéis tipográficos ocupa o lugar da variedade fotográfica e reduz a percepção de uma loja multimarcas. A entrega deve listar as fotografias como pendência material. Após obter autorização, utilizar fotos oficiais com embalagem correspondente ao SKU, fundo uniforme, `object-fit: contain`, tamanhos responsivos e verificação em três resoluções.
+## Limites do aceite
 
-## Aceite visual pendente
+Aprovação de coerência e organização visual do protótipo V2 nas capturas listadas. Não significa aceitação subjetiva da identidade pelo usuário, nem garantia de que a interface será percebida como “sem aparência de IA”. Essa percepção depende do conjunto e da avaliação do usuário.
 
-Nas capturas inspecionadas, cabeçalho, grids, sacola, preços e detalhes do produto mantêm boa organização, com nomes completos e sem overflow aparente. A apresentação da sacola é particularmente clara e a separação do resumo funciona nas duas resoluções. Isso não substitui testes funcionais ou auditoria automatizada de acessibilidade.
+O agente principal informou 18 testes aprovados, incluindo verificações axe. Este revisor não executou novamente essa suíte; consultar o relatório de testes para seu escopo. Screenshots não verificam menu por teclado, persistência da sacola, rotas, nomes acessíveis ou movimento do logotipo. Também não houve nova inspeção visual V2 de catálogo, produto e sacola neste subtrabalho.
 
-Foi identificada uma colisão visual real no hero: o sticker laranja cobre parte de “de você.” em mobile e tablet. Recomendação enviada ao agente principal: remover o sticker no breakpoint de até 1100px ou reposicioná-lo acima do lettering. O símbolo b. do bloco internacional mobile aproxima-se bastante do título; continua legível, mas pode receber mais espaço numa próxima revisão. Os textos foram aumentados pelo agente principal após os achados iniciais e a paleta final usa lavanda no hero.
+Os problemas históricos de sticker sobre o lettering, rotação e símbolos b. gigantes não estão presentes nas capturas V2. Nenhum arquivo de implementação foi alterado por esta revisão.
 
-Checklist para a versão corrigida:
+### Ajuste após a revisão
 
-- Screenshot desktop, tablet e mobile sem overflow horizontal.
-- Nome completo do logo visível no mobile, animação desktop sem deslocamento.
-- Cabeçalho com pesquisa utilizável e botões alcançáveis.
-- Texto principal do hero sem colidir com sticker ou ultrapassar o painel.
-- Produtos com nomes completos e preços alinhados.
-- Menu com foco, fechamento por Escape e retorno ao acionador.
-- Filtros mobile abertos sem esconder a ação de limpar.
-- Contraste e nomes acessíveis auditados; tamanho de texto revisado visualmente.
-
-Nenhum arquivo de implementação foi alterado por esta revisão.
-
-## Fechamento da revisão
-
-A versão final substitui o inglês por “CUIDADOS PARA TODOS OS DIAS”, usa lavanda no hero e remove o sticker em até 1100px. As capturas finais foram regeneradas; o texto do banner mobile ficou livre de sobreposição. Os placeholders de fotos permanecem como limitação explícita. Build, lint e 18 testes passaram também no Chromium padrão. A identidade está implementada; o acabamento fotográfico comercial continua pendente.
+O painel secundário foi omitido no mobile e a chamada principal foi compactada. As capturas finais foram regeneradas; a vitrine aparece mais cedo. Nomes de países no painel desktop/tablet pesquisam as marcas correspondentes no catálogo. Build, lint e os 18 testes passaram após esse ajuste.
