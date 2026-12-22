@@ -219,3 +219,39 @@ test("sacola inválida e produto inexistente", async ({ page }) => {
     page.getByRole("heading", { name: "Esse cuidado não está aqui." }),
   ).toBeVisible();
 });
+
+test("fotografias reais, galeria e recuperação de falha", async ({ page }) => {
+  await page.goto("/catalogo");
+  const photos = page.locator(".product-card .product-visual img");
+  await expect(photos).toHaveCount(6);
+  for (const photo of await photos.all()) {
+    await photo.scrollIntoViewIfNeeded();
+    await expect
+      .poll(() =>
+        photo.evaluate(
+          (img: HTMLImageElement) => img.complete && img.naturalWidth > 0,
+        ),
+      )
+      .toBeTruthy();
+    const inside = await photo.evaluate((img) => {
+      const a = img.getBoundingClientRect(),
+        b = img.parentElement!.getBoundingClientRect();
+      return a.width <= b.width + 1 && a.height <= b.height + 1;
+    });
+    expect(inside).toBeTruthy();
+  }
+  await page.goto("/produto/babaria-avena");
+  await page.getByRole("button", { name: "Ver fotografia 2" }).click();
+  await expect(
+    page.getByRole("button", { name: "Ver fotografia 2" }),
+  ).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".gallery .product-visual img")).toHaveAttribute(
+    "src",
+    /babaria-avena-back/,
+  );
+  await page.route("**/images/nivelazione-pes*.webp", (route) => route.abort());
+  await page.goto("/produto/nivelazione-pes");
+  await expect(page.locator(".gallery .photo-pending")).toContainText(
+    "indisponível",
+  );
+});
