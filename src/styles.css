@@ -248,35 +248,12 @@ svg {
   align-items: center;
   gap: 12px;
 }
-.hero {
-  display: grid;
-  grid-template-columns: 1.06fr 1fr;
-  min-height: 570px;
-  margin: 28px 4.5% 0;
-  gap: 20px;
-}
-.hero-copy {
-  padding: 36px 0 0;
-}
 .eyebrow {
   font-size: 9px;
   letter-spacing: 0.12em;
   font-weight: 750;
   line-height: 1.7;
   text-transform: uppercase;
-}
-.hero h1 {
-  font-size: clamp(42px, 4.8vw, 75px);
-  line-height: 1.05;
-  margin: 24px 0;
-}
-.hero h1 span {
-  color: var(--brand);
-}
-.hero-description {
-  font-size: 13px;
-  line-height: 1.8;
-  margin-bottom: 27px;
 }
 .button {
   display: inline-flex;
@@ -299,23 +276,6 @@ svg {
 }
 .button.full {
   width: 100%;
-}
-.hero-foot {
-  margin-top: 37px;
-  padding-top: 18px;
-  border-top: 1px solid var(--line);
-  display: flex;
-  justify-content: space-between;
-  font-size: 9px;
-  max-width: 90%;
-}
-.brand-promise {
-  display: flex;
-  justify-content: space-between;
-  padding: 22px 4.5%;
-  border-bottom: 1px solid var(--line);
-  margin-top: 28px;
-  font-size: 10px;
 }
 .section {
   padding: 68px 4.5%;
@@ -474,141 +434,6 @@ svg {
   color: #62665c;
   margin-top: 23px;
   line-height: 1.7;
-}
-.needs-section {
-  padding: 65px 4.5%;
-  display: grid;
-  grid-template-columns: 1fr 1.35fr;
-  gap: 60px;
-  background: var(--surface);
-}
-.needs-intro h2 {
-  font-size: 45px;
-  margin: 16px 0 22px;
-}
-.needs-intro > p:not(.eyebrow) {
-  font-size: 12px;
-  color: #5a5e53;
-  margin-bottom: 30px;
-}
-.needs-list > a {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-  padding: 25px 0;
-  border-top: 1px solid #c4c7bc;
-}
-.needs-list > a:last-child {
-  border-bottom: 1px solid #c4c7bc;
-}
-.need-number {
-  font-size: 9px;
-  align-self: flex-start;
-  padding-top: 5px;
-}
-.needs-list > a > div {
-  flex: 1;
-}
-.needs-list > a > div > span {
-  font-size: 9px;
-  color: #64685d;
-}
-.needs-list h3 {
-  font-size: 22px;
-  letter-spacing: -0.045em;
-  margin-top: 7px;
-  line-height: 1.2;
-}
-.international-grid {
-  display: grid;
-  grid-template-columns: 1.25fr 1fr 1fr;
-  gap: 24px;
-}
-.country-block {
-  background: var(--surface);
-  padding: 28px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-height: 395px;
-}
-.country-block > span {
-  font-size: 8px;
-  letter-spacing: 0.12em;
-  font-weight: 750;
-}
-.country-block > p {
-  font-size: 48px;
-  line-height: 1.05;
-  letter-spacing: -0.06em;
-  font-weight: 750;
-  margin: 28px 0;
-}
-.country-block em {
-  font-style: normal;
-  color: var(--brand);
-}
-.country-block > a {
-  font-size: 11px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1px solid #b4a4c3;
-  padding-top: 20px;
-}
-.campaign {
-  margin: 0 4.5%;
-  background: var(--brand);
-  position: relative;
-  overflow: hidden;
-  padding: 46px;
-}
-.campaign h2 {
-  font-size: 40px;
-  margin: 22px 0 28px;
-  position: relative;
-  z-index: 1;
-  max-width: 75%;
-}
-.campaign .button {
-  position: relative;
-  z-index: 1;
-}
-.brand-strip {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  align-items: center;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 27px 0;
-  gap: 18px;
-}
-.brand-strip > a {
-  font-size: 18px;
-  font-weight: 750;
-  letter-spacing: -0.05em;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-}
-.brand-strip > a:nth-child(3) {
-  font-size: 13px;
-}
-.benefits {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  padding: 30px 4.5%;
-  gap: 30px;
-  border-top: 1px solid var(--line);
-}
-.benefits b {
-  font-size: 11px;
-}
-.benefits p {
-  font-size: 10px;
-  color: #686c61;
-  margin-top: 7px;
 }
 footer {
   background: var(--ink);
@@ -1282,21 +1107,6 @@ summary::-webkit-details-marker {
   }
 }
 @media (min-width: 1500px) {
-  .hero {
-    min-height: 650px;
-  }
-  .hero-copy {
-    padding-top: 55px;
-  }
-  .hero h1 {
-    font-size: 80px;
-  }
-  .hero-description {
-    font-size: 16px;
-  }
-  .hero-foot {
-    margin-top: 65px;
-  }
   .product-visual {
     height: 370px;
   }
@@ -1319,27 +1129,11 @@ summary::-webkit-details-marker {
   .header-action > span {
     display: none;
   }
-  .hero {
-    min-height: 490px;
-  }
-  .hero h1 {
-    font-size: 53px;
-  }
-  .hero-foot {
-    font-size: 8px;
-  }
-  .hero-copy {
-    padding-top: 25px;
-  }
   .product-visual {
     height: 250px;
   }
   .section-heading h2 {
     font-size: 31px;
-  }
-  .brand-strip {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
   }
   .catalog-layout {
     gap: 25px;
@@ -1347,12 +1141,6 @@ summary::-webkit-details-marker {
   }
   .catalog-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .needs-section {
-    gap: 35px;
-  }
-  .needs-list h3 {
-    font-size: 20px;
   }
   .product-detail {
     gap: 35px;
@@ -1374,9 +1162,6 @@ summary::-webkit-details-marker {
   }
   .footer-top {
     gap: 35px;
-  }
-  .country-block > p {
-    font-size: 39px;
   }
 }
 @media (max-width: 760px) {
@@ -1436,38 +1221,6 @@ summary::-webkit-details-marker {
   }
   .quick-nav a:last-child {
     padding-right: 10px;
-  }
-  .hero {
-    grid-template-columns: 1fr;
-    margin: 0;
-    gap: 0;
-  }
-  .hero-copy {
-    padding: 33px 5% 28px;
-  }
-  .hero .eyebrow {
-    font-size: 8px;
-  }
-  .hero h1 {
-    font-size: 53px;
-    margin: 20px 0;
-  }
-  .hero-description {
-    font-size: 12px;
-  }
-  .hero-foot {
-    font-size: 9px;
-    max-width: 100%;
-    margin-top: 27px;
-  }
-  .brand-promise {
-    padding: 20px 5%;
-    margin-top: 20px;
-    gap: 20px;
-    font-size: 9px;
-  }
-  .brand-promise > span:last-child {
-    display: none;
   }
   .section {
     padding: 43px 5%;
@@ -1540,90 +1293,6 @@ summary::-webkit-details-marker {
   .collection-note {
     font-size: 8px;
     margin-top: 20px;
-  }
-  .needs-section {
-    grid-template-columns: 1fr;
-    gap: 28px;
-    padding: 40px 5%;
-  }
-  .needs-intro h2 {
-    font-size: 37px;
-    margin-bottom: 15px;
-  }
-  .needs-intro > p:not(.eyebrow) {
-    font-size: 11px;
-    margin-bottom: 17px;
-  }
-  .needs-list > a {
-    padding: 21px 0;
-    gap: 20px;
-  }
-  .needs-list h3 {
-    font-size: 21px;
-  }
-  .needs-list > a > div > span {
-    font-size: 9px;
-  }
-  .international-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 28px 15px;
-  }
-  .country-block {
-    grid-column: 1/-1;
-    min-height: 280px;
-    position: relative;
-    padding: 25px;
-  }
-  .country-block > p {
-    font-size: 45px;
-    margin: 25px 0;
-  }
-  .country-block > a {
-    max-width: 180px;
-    font-size: 10px;
-  }
-  .campaign {
-    margin: 0 5%;
-    padding: 30px 25px;
-  }
-  .campaign h2 {
-    font-size: 30px;
-    max-width: 100%;
-    margin: 18px 0 25px;
-  }
-  .campaign .eyebrow {
-    font-size: 7px;
-  }
-  .campaign .button {
-    font-size: 10px;
-    padding: 15px;
-  }
-  .brand-strip {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px 15px;
-  }
-  .brand-strip > a {
-    font-size: 20px;
-  }
-  .benefits {
-    grid-template-columns: 1fr;
-    gap: 21px;
-    padding: 27px 5%;
-  }
-  .benefits > div {
-    padding-bottom: 16px;
-    border-bottom: 1px solid var(--line);
-  }
-  .benefits > div:last-child {
-    border: 0;
-    padding: 0;
-  }
-  .benefits b {
-    font-size: 11px;
-  }
-  .benefits p {
-    font-size: 10px;
-    margin-top: 5px;
   }
   footer {
     padding: 35px 5% 20px;
@@ -1920,9 +1589,6 @@ summary::-webkit-details-marker {
   }
 }
 @media (max-width: 380px) {
-  .hero h1 {
-    font-size: 47px;
-  }
   .product-visual,
   .catalog-grid .product-visual {
     height: 195px;
@@ -1935,12 +1601,6 @@ summary::-webkit-details-marker {
   }
   .product-meta span:last-child {
     display: none;
-  }
-  .needs-list h3 {
-    font-size: 18px;
-  }
-  .hero-foot {
-    font-size: 8px;
   }
   .brand-directory h2 {
     font-size: 23px;
@@ -1959,10 +1619,6 @@ summary::-webkit-details-marker {
   }
 }
 /* Legibilidade comercial e contraste revisados no navegador. */
-
-.campaign {
-  color: var(--ink);
-}
 .search input,
 .catalog-search input {
   font-size: 13px;
@@ -1970,13 +1626,6 @@ summary::-webkit-details-marker {
 .header-action,
 .quick-nav {
   font-size: 12px;
-}
-.hero-description {
-  font-size: 15px;
-}
-.hero-foot,
-.brand-promise {
-  font-size: 11px;
 }
 .eyebrow {
   font-size: 10px;
@@ -2019,13 +1668,6 @@ summary::-webkit-details-marker {
   }
   .quick-nav {
     font-size: 11px;
-  }
-  .hero-description {
-    font-size: 14px;
-  }
-  .hero-foot,
-  .brand-promise {
-    font-size: 10px;
   }
   .eyebrow {
     font-size: 9px;
