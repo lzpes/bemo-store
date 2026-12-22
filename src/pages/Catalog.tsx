@@ -47,28 +47,27 @@ export default function Catalog() {
     );
   const title =
     location.pathname === "/novidades"
-      ? "Novas descobertas."
+      ? "Novidades"
       : location.pathname === "/ofertas"
-        ? "Bons cuidados. Preços claros."
+        ? "Ofertas"
         : location.pathname === "/pesquisa"
-          ? "Vamos encontrar seu cuidado."
-          : brand || need || "Um mundo de cuidados.";
+          ? "Resultados da pesquisa"
+          : brand || need || "Todos os produtos";
   return (
-    <div className="page section">
+    <div className="page section catalog-page">
       <div className="breadcrumb">
         <Link to="/">Início</Link>
         <span>/</span>
         <span>Catálogo</span>
       </div>
       <div className="page-intro">
-        <p className="eyebrow">AUTOCUIDADO QUE ATRAVESSA FRONTEIRAS</p>
         <h1>{title}</h1>
         <p>
           {location.pathname === "/ofertas"
             ? "Ainda não há promoções ativas. Explore os preços estimados do primeiro catálogo."
             : location.pathname === "/novidades"
               ? "Conheça os produtos candidatos ao nosso catálogo de estreia."
-              : "Encontre novas possibilidades para o cuidado de todos os dias."}
+              : "Filtre por marca, necessidade ou preço."}
         </p>
       </div>
       <form className="catalog-search" onSubmit={(e) => e.preventDefault()}>
